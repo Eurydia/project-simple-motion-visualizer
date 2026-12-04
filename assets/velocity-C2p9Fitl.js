@@ -1,0 +1,1 @@
+import{n as e}from"./index-DblMO40T.js";var t=((t={},n={})=>(n.locale??e())===`th`?`ความเร็ว`:`Velocity`);export{t};
