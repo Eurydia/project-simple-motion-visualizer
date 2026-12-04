@@ -1,9 +1,12 @@
+import GithubIcon from "@mui/icons-material/GitHub";
 import TranslateIcon from "@mui/icons-material/Translate";
 import Box from "@mui/material/Box";
 import Button from "@mui/material/Button";
 import Container from "@mui/material/Container";
 import CssBaseline from "@mui/material/CssBaseline";
 import Divider from "@mui/material/Divider";
+import IconButton from "@mui/material/IconButton";
+import Link from "@mui/material/Link";
 import Paper from "@mui/material/Paper";
 import Stack from "@mui/material/Stack";
 import ThemeProvider from "@mui/system/ThemeProvider";
@@ -36,10 +39,7 @@ function RootComponent() {
           component="nav"
           elevation={0}
           sx={(theme) => ({
-            backgroundColor: theme.alpha(
-              theme.palette.background.paper,
-              0.84,
-            ),
+            backgroundColor: theme.alpha(theme.palette.background.paper, 0.84),
             border: `${theme.spacing(0.125)} dashed ${theme.alpha(theme.palette.text.primary, 0.36)}`,
             boxShadow: `${theme.spacing(0.25)} ${theme.spacing(0.375)} 0 ${theme.alpha(theme.palette.text.primary, 0.1)}`,
             px: { xs: 2, md: 3 },
@@ -122,6 +122,17 @@ function RootComponent() {
               >
                 {getLocale() === "en" ? m.thai() : m.english()}
               </Button>
+            </Box>
+            <Box component="li">
+              <IconButton
+                LinkComponent={Link}
+                disableRipple
+                color="inherit"
+                href="https://github.com/Eurydia/project-simple-motion-visualizer"
+                target="_blank"
+              >
+                <GithubIcon />
+              </IconButton>
             </Box>
           </Stack>
         </Paper>
